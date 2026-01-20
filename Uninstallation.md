@@ -1,4 +1,5 @@
 **Windows Installer Method**
+
 Go to Windows Settings → Apps
 Find "Windows AI Assistant"
 Click Uninstall
